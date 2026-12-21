@@ -6,6 +6,7 @@ on:
       - main
       - develop
   pull_request:
+  workflow_call:
   schedule:
     - cron: '15 3 * * 1'
 
